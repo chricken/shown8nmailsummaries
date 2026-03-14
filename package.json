@@ -1,0 +1,16 @@
+{
+  "name": "n8n_summaries",
+  "version": "1.0.0",
+  "description": "Stell Dir vor, Du hast einen Wirkflow in n8n, der neue Mails in einem bewertet und Zusammenfassungen schreibt.\r Diese Zusammenfassungen sollen dann in einer Übersicht angezeigt werden.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
